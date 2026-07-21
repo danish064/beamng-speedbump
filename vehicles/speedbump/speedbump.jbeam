@@ -1,0 +1,245 @@
+{
+"speedbump":{
+	"information":{
+		"authors":"Aldray",
+		"name":"Speedbump",           
+    }
+	
+    "slotType" : "main",
+	
+	"refNodes":[
+		["ref:", "back:", "left:", "up:", "leftCorner:", "rightCorner:"]
+		["n10", "n20", "nl7", "n11", "nl0", "nr2"]	
+	
+    ],
+
+    "cameraExternal": {
+        "distance":6,
+        "distanceMin":8,
+        "offset":{"x":0.0, "y":0.0, "z":0.0},
+        "fov":65
+    },
+
+	"variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "minDis", "maxDis", "stepDis", "title", "description"],
+        ["$width", "range", "", "Speedbump Scale", 1, 0.5, 4, 50, 400, 1,  "Width Scale Multiplier", "Scale the width of the speedbump"],
+        ["$length", "range", "", "Speedbump Scale", 1, 0.5, 4, 50, 400, 1, "Length Scale Multiplier", "Scale the length of the speedbump"],
+        ["$height", "range", "", "Speedbump Scale", 1, 0.5, 4, 50, 400, 1, "Height Scale Multiplier", "Scale the height of the speedbump"]
+    ],
+           
+	 "flexbodies": [
+		["mesh", "[group]:","nonFlexMaterials"],     
+		["speedbump", ["speedbump_group"],[],{"pos":{"x":0.0,"y":0.0,"z":"0.0"},"rot":{"x":0,"y":0,"z":0},"scale":{"x":"$width","y":"$length","z":"$height"}}], 	
+	],	  
+	
+//--Nodes--
+	"nodes":[
+		["id", "posX", "posY", "posZ"],
+		    {"frictionCoef":2.0}, 
+            {"nodeWeight":400.0},    
+			{"nodeMaterial":"|NM_ASPHALT"},
+            {"collision":true},
+            {"selfCollision":false},
+            {"fixed":false},	
+            {"group":"speedbump_group"},
+			["nl0","$=$width*1.0","$=$length*-1.505",0.0],
+			["n1",0.0,"$=$length*-1.505",0.0],
+			["nr2","$=$width*-1.0","$=$length*-1.505",0.0],
+			["n3",0.0,"$=$length*-1.343","$=$height*0.052"],
+			["nl4","$=$width*0.757","$=$length*-1.181","$=$height*0.103"],
+			["n5",0.0,"$=$length*-1.181","$=$height*0.103"],
+			["nr6","$=$width*-0.757","$=$length*-1.181","$=$height*0.103"],
+			["nl7","$=$width*1.0",0.0,0.0],
+			["nl8","$=$width*0.879",0.0,"$=$height*0.052"],
+			["nl9","$=$width*0.757",0.0,"$=$height*0.103"],
+			["n10",0.0,0.0,0.0],
+			["n11",0.0,0.0,"$=$height*0.103"],
+			["nr12","$=$width*-0.757",0.0,"$=$height*0.103"],
+			["nr13","$=$width*-0.879",0.0,"$=$height*0.052"],
+			["nr14","$=$width*-1.0",0.0,0.0],
+			["nl15","$=$width*0.757","$=$length*1.181","$=$height*0.103"],
+			["n16",0.0,"$=$length*1.181","$=$height*0.103"],
+			["nr17","$=$width*-0.757","$=$length*1.181","$=$height*0.103"],
+			["n18",0.0,"$=$length*1.343","$=$height*0.052"],
+			["nl19","$=$width*1.0","$=$length*1.505",0.0],
+			["n20",0.0,"$=$length*1.505",0.0],
+			["nr21","$=$width*-1.0","$=$length*1.505",0.0],
+		
+           {"group":""},	
+	   	
+	
+		
+	],
+	"thrusters": [       
+         ["id1:", "id2:"],
+        {"factor": 3111000},
+        {"thrustLimit": 3151000},
+		{"control": "custom_thruster"},  
+	
+  
+        {"factor": 3157000},
+        {"thrustLimit": 3155000},
+        {"control": "custom_thruster_2"},
+			
+	
+	],
+	
+
+	
+	
+	
+	
+    "hydros": [
+        ["id1:","id2:"],
+        {"beamPrecompression":1.0, "beamType":"|PRESSURE", "beamLongBound":2.0, "beamShortBound":2.0},
+        {"beamSpring":2000,"beamDamp":1000.0,"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+//        ["","", {"factor": -0.4,"steeringWheelLock":175,"inRate":1000.0,"outRate":500.0,}],
+ 
+
+      
+	],	
+		
+		
+//--Beams--
+	"beams":[
+		  ["id1:", "id2:"],
+          {"beamSpring":180000000,"beamDamp":2400.0},
+          {"beamDeform": "FLT_MAX","beamStrength":"FLT_MAX"},
+      	["nl0","n1"],
+		["nl0","nl4"],
+		["nr6","n5"],
+		["nr2","nr6"],
+		["nr2","nr14"],
+		["nr17","nr12"],
+		["nr21","nr17"],
+		["nr21","n20"],
+		["nl15","n16"],
+		["nl19","nl15"],
+		["nl19","nl7"],
+		["nl4","nl9"],
+		["nl15","nl9"],
+		["nl0","nl7"],
+		["nr21","nr14"],
+		["nl7","nl8"],
+		["nl15","n11"],
+		["nr6","n11"],
+		["nr17","n11"],
+		["nl4","n11"],
+		["nl0","n10"],
+		["nr21","n10"],
+		["nr2","n10"],
+		["nl19","n10"],
+		["n11","n10"],
+		["nr17","n10"],
+		["nl15","n10"],
+		["nl4","n10"],
+		["nr6","n10"],
+		["nl19","n11"],
+		["nr2","n11"],
+		["nl0","n11"],
+		["nr21","n11"],
+		["nl19","n20"],
+		["nr17","n16"],
+		["n20","n18"],
+		["n16","n18"],
+		["nl15","n18"],
+		["nr17","n18"],
+		["nr21","n18"],
+		["nl19","n18"],
+		["nr2","n1"],
+		["nl4","n5"],
+		["n1","n3"],
+		["n5","n3"],
+		["nr6","n3"],
+		["nl4","n3"],
+		["nl0","n3"],
+		["nr2","n3"],
+		["nr6","nr12"],
+		["nr14","nr13"],
+		["nr12","nr13"],
+		["nl9","nl8"],
+		["nl15","nl8"],
+		["nl19","nl8"],
+		["nl4","nl8"],
+		["nl0","nl8"],
+		["nr6","nr13"],
+		["nr2","nr13"],
+		["nr17","nr13"],
+		["nr21","nr13"],
+		["n10","n18"],
+		["n10","n3"],
+		["n10","nr13"],
+		["n10","nl8"],
+		["n11","nl8"],
+		["n11","nr13"],
+		["n11","n18"],
+		["n11","n3"],
+		["n10","n16"],
+		["n10","n5"],
+		["n10","nl9"],
+		["n10","nr12"],
+		["nl19","nl0"],
+		["nl7","n10"],
+		["nl4","nl15"],
+		["nl9","n11"],
+		["nr17","nr6"],
+		["nr12","n11"],
+		["nl15","nr17"],
+		["n16","n11"],
+		["nr6","nl4"],
+		["n5","n11"],
+		["nr2","nr21"],
+		["nr14","n10"],
+		["nl0","nr2"],
+		["n1","n10"],
+		["nr21","nl19"],
+		["n20","n10"],
+ 	
+
+],
+    "triangles": [
+          ["id1:","id2:","id3:"],
+          {"dragCoef":1.1},			
+		["n3","n5","nr6"],
+		["nr13","nr12","nr17"],
+		["n18","n16","nl15"],
+		["nl8","nl9","nl4"],
+		["nl7","n10","nl19"],
+		["nl9","n11","nl4"],
+		["nr12","n11","nr17"],
+		["n16","n11","nl15"],
+		["n5","n11","nr6"],
+		["nr14","n10","nr2"],
+		["n1","n10","nl0"],
+		["n20","n10","nr21"],
+		["nr17","n16","n18"],
+		["n18","nl15","nl19"],
+		["nr21","nr17","n18"],
+		["n20","nr21","n18"],
+		["n20","n18","nl19"],
+		["nl4","n5","n3"],
+		["n3","nr6","nr2"],
+		["nl0","nl4","n3"],
+		["n1","nl0","n3"],
+		["n1","n3","nr2"],
+		["nl15","nl9","nl8"],
+		["nr6","nr12","nr13"],
+		["nl19","nl15","nl8"],
+		["nl7","nl19","nl8"],
+		["nl8","nl4","nl0"],
+		["nl7","nl8","nl0"],
+		["nr2","nr6","nr13"],
+		["nr14","nr2","nr13"],
+		["nr13","nr17","nr21"],
+		["nr14","nr13","nr21"],
+		["nl7","nl0","n10"],
+		["nl9","nl15","n11"],
+		["nr12","nr6","n11"],
+		["n16","nr17","n11"],
+		["n5","nl4","n11"],
+		["nr14","nr21","n10"],
+		["n1","nr2","n10"],
+		["n20","nl19","n10"],
+    ],
+},
+}

@@ -1,0 +1,18 @@
+{
+  "speedbump": {
+    "name": "speedbump",
+    "mapTo": "speedbump",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/speedbump/speedbump_b.color.dds",
+        "normalMap": "/vehicles/speedbump/speedbump_n.normal.dds",
+        "roughnessMap": "/vehicles/speedbump/speedbump_rough.data.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "version": 1.5
+  }
+}
