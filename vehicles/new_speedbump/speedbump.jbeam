@@ -1,8 +1,8 @@
 {
-"speedbump":{
+"new_speedbump":{
 	"information":{
-		"authors":"Aldray",
-		"name":"Speedbump",           
+		"authors":"Dan",
+		"name":"New Speedbump",           
     }
 	
     "slotType" : "main",
@@ -22,9 +22,9 @@
 
 	"variables": [
         ["name", "type", "unit", "category", "default", "min", "max", "minDis", "maxDis", "stepDis", "title", "description"],
-        ["$width", "range", "", "Speedbump Scale", 1, 0.5, 4, 50, 400, 1,  "Width Scale Multiplier", "Scale the width of the speedbump"],
-        ["$length", "range", "", "Speedbump Scale", 1, 0.5, 4, 50, 400, 1, "Length Scale Multiplier", "Scale the length of the speedbump"],
-        ["$height", "range", "", "Speedbump Scale", 1, 0.5, 4, 50, 400, 1, "Height Scale Multiplier", "Scale the height of the speedbump"]
+        ["$width", "range", "", "New Speedbump Scale", 1, 0.5, 4, 50, 400, 1,  "Width Scale Multiplier", "Scale the width of the speedbump"],
+        ["$length", "range", "", "New Speedbump Scale", 1, 0.5, 4, 50, 400, 1, "Length Scale Multiplier", "Scale the length of the speedbump"],
+        ["$height", "range", "", "New Speedbump Scale", 1, 0.5, 4, 50, 400, 1, "Height Scale Multiplier", "Scale the height of the speedbump"]
     ],
            
 	 "flexbodies": [

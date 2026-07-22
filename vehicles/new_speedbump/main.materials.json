@@ -1,0 +1,13 @@
+{
+  "new_speedbump": {
+    "name": "new_speedbump",
+    "mapTo": "speedbump",
+    "class": "Material",
+    "version": 1.5,
+    "baseColorMap": ["/vehicles/new_speedbump/speedbump_b.color.dds"],
+    "normalMap": ["/vehicles/new_speedbump/speedbump_n.normal.dds"],
+    "roughnessMap": ["/vehicles/new_speedbump/speedbump_rough.data.dds"],
+    "metallicFactor": [0],
+    "roughnessFactor": [1]
+  }
+}

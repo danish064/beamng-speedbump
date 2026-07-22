@@ -1,8 +1,8 @@
 {
   "format":2,
-  "licenseName":"Aldray",
-  "mainPartName":"speedbump",
-  "model":"speedbump",
+  "licenseName":"Dan",
+  "mainPartName":"new_speedbump",
+  "model":"new_speedbump",
   "paints":[
     {
       "baseColor":[

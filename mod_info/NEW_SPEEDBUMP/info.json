@@ -1,0 +1,10 @@
+{
+    "title": "New Speedbump",
+    "username": "Dan",
+    "tagid": "NEW_SPEEDBUMP",
+    "version_string": "1.0",
+    "tag_line": "What you need to make cars go slow, or make them fly",
+    "message": "This mod adds a speed bump prop that you can move, clone, and adjust its size! The possibilities are endless.\n\nFeatures:\n- Strong structure to keep steady and stable during collision.\n- Light enough to be moved with the node grabber (100% Force is recommended).\n- The size is adjustable! You can change the width, height, and length values to modify the shape of the speed bump as you like.",
+    "category_title": "",
+    "prefix_title": ""
+}
